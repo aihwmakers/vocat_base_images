@@ -1,0 +1,10 @@
+esp_toml_version = 1.0
+firmware_images_url = "https://aihwmakers.github.io/vocat_base_images/"
+
+supported_apps = ["vocat_base_qmc6309_20260423"]
+
+[vocat_base_qmc6309_20260423]
+chipsets = ["ESP32-C61"]
+image.esp32-s3 = "vocat_base_qmc6309_20260423.bin"
+ios_app_url = ""
+android_app_url = ""
